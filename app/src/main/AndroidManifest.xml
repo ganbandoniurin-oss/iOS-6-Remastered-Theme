@@ -1,13 +1,20 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
         android:allowBackup="false"
-        android:label="iOS-6 Remastered"
+        android:label="iOS 6 Remastered"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
         android:theme="@android:style/Theme.Holo.Light.NoActionBar"
         android:hardwareAccelerated="true">
         <activity
             android:name=".MainActivity"
-            android:label="iOS-6 Remastered"
+            android:label="iOS 6 Remastered"
+            android:icon="@mipmap/ic_launcher"
             android:screenOrientation="unspecified">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.HOME" />
