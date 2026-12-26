@@ -8,6 +8,7 @@ import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
+import android.os.Build;
 import android.view.Gravity;
 import android.view.View;
 import android.widget.BaseAdapter;
@@ -27,8 +28,10 @@ public class MainActivity extends Activity {
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
         pm = getPackageManager();
-        getWindow().setStatusBarColor(Color.rgb(25, 75, 135));
-        getWindow().setNavigationBarColor(Color.rgb(15, 35, 65));
+        if (Build.VERSION.SDK_INT >= 21) {
+            getWindow().setStatusBarColor(Color.rgb(25, 75, 135));
+            getWindow().setNavigationBarColor(Color.rgb(15, 35, 65));
+        }
         loadApps();
         buildHome();
     }
